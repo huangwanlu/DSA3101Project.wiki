@@ -1,4 +1,4 @@
-# Introduction 
+# Introduction v
 
 Imagine you work in a bank. What do you think are some major challenges that banks face? For our group project, we worked closely with GXS bank, a bank which specialises in providing digital banking services tailored to the needs of Singapore’s everyday consumers and small businesses. They have communicated to us that one of their major challenges is dealing with and predicting customer churn. With a wide range of new technology available at our disposal, we aim to tackle this issue through a data driven approach. 
 
