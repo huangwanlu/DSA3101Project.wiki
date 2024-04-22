@@ -9,7 +9,8 @@ The dashboard is the main screen where you can access various charts and informa
 * Sidebar: This is a menu on the side of the screen. It includes the GXS Bank logo and links to different parts of the application, like "Churn Predictions" and "Retention Strategies." You can hide or show this sidebar to make more space on your screen.
 * Topbar: This is a bar at the top of the screen where you can switch between dark mode and light mode, depending on your preference.
 
-`<Item
+```
+<Item
  title="Retention Stategies"
  to="/retention-strategies"
  icon={<OnlinePredictionIcon />}
@@ -25,8 +26,8 @@ The dashboard is the main screen where you can access various charts and informa
  setSelected={setSelected}
  sx = {{ fontSize: '1rem' }}
  />
-`
-Here is how we created the sidebar. The web application navigates to the "/retention-strategies" route or "/churn-prediction" route when clicked respectively.
+```
+Here is how we created the sidebar. The web application navigates to the "`/retention-strategies`" route or "`/churn-prediction`" route when clicked respectively.
 
 # Charts and Visualizations
 The dashboard includes several charts to help you understand customer churn:
@@ -42,11 +43,15 @@ The "Retention Strategies" section provides ideas and recommendations to reduce 
 # Churn Predictions
 This section allows you to predict customer churn by uploading a CSV file (a type of spreadsheet file). Here's what you can do in this section:
 
+<img width="1440" alt="Screenshot 2024-04-23 at 1 12 49 AM" src="https://github.com/huangwanlu/DSA3101Project/assets/156331932/ce0756dd-de7c-4c3a-98ab-1affd8dd46b2">
+<img width="1440" alt="Screenshot 2024-04-23 at 1 13 05 AM" src="https://github.com/huangwanlu/DSA3101Project/assets/156331932/00e04188-c5bd-4e68-8dbd-27686a3666bf">
+
 * File Upload: You can upload a CSV file containing customer data. A helpful question mark icon shows you what the file should look like, with details on the required columns and data format.
 * Displaying Predictions: After uploading the file, you'll see a table with a new "Churn" column. If a customer is predicted to churn, it will show "1"; if not, it will show "0." This makes it easy to identify which customers are at risk.
 * Sorting and Filtering: You can sort the data in ascending or descending order, or filter it by specific criteria. For example, you can filter by "Country" to see customers from a particular country.
 
-`const handleUploadClick = async (event) => {
+```
+const handleUploadClick = async (event) => {
         event.preventDefault();
 
         const formData = new FormData();
@@ -63,7 +68,8 @@ This section allows you to predict customer churn by uploading a CSV file (a typ
             setDataFetched(true);
             console.log(churnData)
     }
-`
+```
+
 1. Prevent Default Behavior: The first thing this function does is prevent the default behavior of the event (usually a button click or form submission). This stops the browser from doing anything unexpected, like reloading the page.
 2. Create `FormData`: The function creates a new FormData object, which is a special kind of data structure used to send files or form data over the internet.
 3. Add the File: The `formData.append('file_upload', file)` line takes a file (from an uploads input field) and adds it to the `FormData` object. This step makes the file ready for sending to a server.
@@ -75,7 +81,8 @@ This section allows you to predict customer churn by uploading a CSV file (a typ
 
 # Data Export
 This feature allows you to download reports and export data. You can download reports from both the main dashboard and the "Churn Predictions" section. The "Download Report" button lets you export to a PDF, while the "Export to CSV" button creates a CSV file for sharing or further analysis. These features make it easier to share insights with others or keep a record of your analysis.
-`
+
+```
     const handleExport = () => {
         const csvData = churnData.map(row => 
             columns.map(column => `"${row[column.field] || ''}"`).join(',')
@@ -93,7 +100,8 @@ This feature allows you to download reports and export data. You can download re
         link.click();
         document.body.removeChild(link);
     }
-`
+```
+
 Here is how we allow users to export data from the application to a CSV file. 
 1. Convert Data to CSV Format: The function starts by converting the existing `churnData` into CSV format. CSV is a common way to represent spreadsheet-like data, where each row is a line, and each column is separated by commas.
 > * Map Data to CSV: The function takes each row of `churnData` and creates a string of data separated by commas. It does this by going through each column and extracting the value for that row. If there's no value, it uses an empty string.
@@ -106,4 +114,6 @@ Here is how we allow users to export data from the application to a CSV file.
 > * Set Download Attribute: The link's download attribute is set to '`churn_data.csv`', specifying the default name for the downloaded file.
 5. Download the File: The function adds the link to the document's body, then simulates a click on the link. This action triggers the download of the CSV file.
 > * Remove the Link: After the download is triggered, the function removes the link from the document's body to clean up.
+
+
 
