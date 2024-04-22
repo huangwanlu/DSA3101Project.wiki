@@ -10,6 +10,8 @@ We have 2 main objectives for our project. Firstly, we aim to aid GXS in its chu
 
 With these broader objectives in mind, let's delve deeper into our project by looking at our project scope.
 
+Firstly, we decided that it would be crucial to identify the key features that lead to customer churn. 
+
 
 # Project Requirements
 
