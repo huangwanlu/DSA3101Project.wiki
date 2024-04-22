@@ -33,7 +33,7 @@ As seen in the sections before this, we have created so many files for both the 
 <img width="1083" alt="Screenshot 2024-04-22 at 10 20 07 AM" src="https://github.com/huangwanlu/DSA3101Project/assets/126158997/bf7afe5d-3a7b-434b-b491-6cddc0a69f38">
 <img width="1079" alt="Screenshot 2024-04-22 at 10 22 21 AM" src="https://github.com/huangwanlu/DSA3101Project/assets/126158997/df9d953d-5680-4852-9de7-467402ded764">
 
-In the Dockerfiles, we specified which base images to use using the "FROM" instruction and set up the working directories using the "WORKDIR" instruction. This ensures that our commands and files are in the right place within the container. We also copied over necessary project files into the container, installed dependencies, and exposed the necessary ports for communication between containers.
+The top image is the Dockerfile for our backend server while the bottom image is the Dockerfile for our frontend server. In the Dockerfiles, we specified which base images to use using the "FROM" instruction and set up the working directories using the "WORKDIR" instruction. This ensures that our commands and files are in the right place within the container. We also copied over necessary project files into the container, installed dependencies, and exposed the necessary ports for communication between containers.
 
 After creating these 2 Dockerfiles, we created a docker-compose file, which contains instructions on building 2 containers for these Dockerfiles at the same time.
 
