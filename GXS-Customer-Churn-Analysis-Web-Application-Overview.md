@@ -3,27 +3,28 @@ Welcome to our application! This platform is designed to help businesses underst
 # Dashboard
 The dashboard is the main screen where you can access various charts and information about customer churn.
 
-[insert dashboard screenshot]
+<img width="1440" alt="Screenshot 2024-04-23 at 1 08 41 AM" src="https://github.com/huangwanlu/DSA3101Project/assets/156331932/00444906-20c8-42e7-81ab-9b0c36225711">
 
 # Navigation
 * Sidebar: This is a menu on the side of the screen. It includes the GXS Bank logo and links to different parts of the application, like "Churn Predictions" and "Retention Strategies." You can hide or show this sidebar to make more space on your screen.
 * Topbar: This is a bar at the top of the screen where you can switch between dark mode and light mode, depending on your preference.
-`            <Item
-              title="Retention Stategies"
-              to="/retention-strategies"
-              icon={<OnlinePredictionIcon />}
-              selected={selected}
-              setSelected={setSelected}
-              sx = {{ fontSize: '1rem' }}
-            />
-             <Item
-              title="Churn Predictions"
-              to="/churn-prediction"
-              icon={<OnlinePredictionIcon />}
-              selected={selected}
-              setSelected={setSelected}
-              sx = {{ fontSize: '1rem' }}
-            />
+
+`<Item
+ title="Retention Stategies"
+ to="/retention-strategies"
+ icon={<OnlinePredictionIcon />}
+ selected={selected}
+ setSelected={setSelected}
+ sx = {{ fontSize: '1rem' }}
+ />
+ <Item
+ title="Churn Predictions"
+ to="/churn-prediction"
+ icon={<OnlinePredictionIcon />}
+ selected={selected}
+ setSelected={setSelected}
+ sx = {{ fontSize: '1rem' }}
+ />
 `
 Here is how we created the sidebar. The web application navigates to the "/retention-strategies" route or "/churn-prediction" route when clicked respectively.
 
@@ -105,3 +106,4 @@ Here is how we allow users to export data from the application to a CSV file.
 > * Set Download Attribute: The link's download attribute is set to '`churn_data.csv`', specifying the default name for the downloaded file.
 5. Download the File: The function adds the link to the document's body, then simulates a click on the link. This action triggers the download of the CSV file.
 > * Remove the Link: After the download is triggered, the function removes the link from the document's body to clean up.
+
