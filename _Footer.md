@@ -30,3 +30,6 @@ As seen in the sections before this, we have created so many files for both the 
 * package.json: It contains all the necessary packages for the frontend.
 * docker-compose.yaml: Connects our backend and frontend Dockerfiles, allowing for seamless communication.
 
+<img width="1083" alt="Screenshot 2024-04-22 at 10 20 07 AM" src="https://github.com/huangwanlu/DSA3101Project/assets/126158997/bf7afe5d-3a7b-434b-b491-6cddc0a69f38">
+
+
