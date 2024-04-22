@@ -35,5 +35,12 @@ As seen in the sections before this, we have created so many files for both the 
 
 In the Dockerfiles, we specified which base images to use using the "FROM" instruction and set up the working directories using the "WORKDIR" instruction. This ensures that our commands and files are in the right place within the container. We also copied over necessary project files into the container, installed dependencies, and exposed the necessary ports for communication between containers.
 
+After creating these 2 Dockerfiles, we created a docker-compose file, which contains instructions on building 2 containers for these Dockerfiles at the same time.
+
+<img width="1082" alt="Screenshot 2024-04-22 at 10 32 44 AM" src="https://github.com/huangwanlu/DSA3101Project/assets/126158997/22016c16-a546-4afb-86a5-51c9fd431989">
+
+Additionally, we also created our own custom network for the ease of communication between our two containers. Once the docker-compose.yaml file is set up, we are now ready to run our application by just typing "docker-compose up" in our terminal.
+
+Essentially, think of this docker process as opening a recipe book (docker compose file), which contains the recipes for cooking different meals (various Dockerfiles). once we open this book (running docker compose file), we are able to cook any meal we want (start up our web application). It's as simple as that!
 
 
