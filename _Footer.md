@@ -1,4 +1,4 @@
-# Introduction v
+# Introduction 
 
 Imagine you work in a bank. What do you think are some major challenges that banks face? For our group project, we worked closely with GXS bank, a bank which specialises in providing digital banking services tailored to the needs of Singapore’s everyday consumers and small businesses. They have communicated to us that one of their major challenges is dealing with and predicting customer churn. With a wide range of new technology available at our disposal, we aim to tackle this issue through a data driven approach. 
 
@@ -16,3 +16,17 @@ Firstly, to help with churn prediction, we implemented machine learning models t
 # Project Requirements
 
 We have defined 3 main requirements for our project, to ensure that the product that we have created is of high quality. Firstly, our product should be able to achieve a high level of accuracy in predicting customer churn. To ensure this, we have implemented many machine learning models and evaluated each model's performance in predicting churn by tapping on evaluation metrics like accuracy. Subsequently, we chose the model which generated the highest accuracy score. Secondly, our product should feature a user interface that is both intuitive and informative. It offers real-time churn prediction and addresses user requirements, facilitating simpler interpretation of intricate data and thereby supporting more informed decision-making. Finally, our product emphasises advanced data pre-processing techniques to streamline data preparation and enhance data quality for predictive modelling.
+
+# Docker Containerisation
+
+As seen in the sections before this, we have created so many files for both the backend and frontend side. Managing all these files can be very tedious and it might be hard to keep track of everything. Luckily for us, there is this concept of Docker which allows us to store all our necessary files and applications in containers, which eases the process of running our applications. The following files are all you need to run our applications using Docker. 
+
+<img width="311" alt="Screenshot 2024-04-21 at 8 43 02 PM" src="https://github.com/huangwanlu/DSA3101Project/assets/126158997/98254ae4-6a72-40cb-a387-b0e1cb531c7f">
+<img width="312" alt="Screenshot 2024-04-21 at 8 43 22 PM" src="https://github.com/huangwanlu/DSA3101Project/assets/126158997/9ff84a04-a4db-4b8a-be28-d64149c50bcf">
+
+* main_Dockerfile: This file contains instructions for setting up the backend and FastAPI components of our application.
+* requirements.txt: Here, we listed all the libraries our application needs to run the backend and FastAPI smoothly.
+* react_Dockerfile: This file handles the frontend part of our application.
+* package.json: It contains all the necessary packages for the frontend.
+* docker-compose.yaml: Connects our backend and frontend Dockerfiles, allowing for seamless communication.
+
