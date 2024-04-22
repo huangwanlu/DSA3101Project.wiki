@@ -4,13 +4,13 @@ Imagine you work in a bank. What do you think are some major challenges that ban
 
 # Project Objectives
 
-We have 2 main objectives for our project. Firstly, we aim to aid GXS in its churn prediction by implementing machine learning models and generating highly accurate churn prediction results. Secondly, through the results generated, we intend to provide suggestions to GXS with regards to reducing churn activities. With all these model implementation running behind the scenes, we need something on our frontend to display these results and insights. We decided to also create a web application, packed with insights and information generated after running our model. As such, our secondary objective is to develop a user-friendly interface to allow users of our web application to comprehend and understand our visualisations easily, as well as to allow users to navigate through our web application with much ease. 
+We have 2 main objectives for our project. Firstly, we aim to aid GXS in its churn prediction. Given various features of each customer, such as age, credit score and tenure, our project should help to predict whether that customer is likely to churn. Secondly, through the results generated, we intend to provide suggestions to GXS with regards to reducing churn activities. With all these model implementation running behind the scenes, we need something on our frontend to display these results and insights. We decided to also create a web application, packed with insights and information generated after running our model. As such, our secondary objective is to develop a user-friendly interface to allow users of our web application to comprehend and understand our visualisations easily, as well as to allow users to navigate through our web application with much ease. 
 
 # Project Scope
 
 With these broader objectives in mind, let's delve deeper into our project by looking at our project scope.
 
-Firstly, we decided that it would be crucial to identify the key features that lead to customer churn. 
+Firstly, to help with churn prediction, we implemented machine learning models to generate highly accurate predictions. This would allow GXS to intervene on their end and make necessary changes to retain their customers. Secondly, we decided that it would be crucial to identify the key features that lead to customer churn. By pinpointing the features that contribute most to churn, we are then able to generate unique insights and suggestions tailored to those particular features to help GXS with its customer retention. Lastly, to aid in user-experience, we have included various features in our web application, such as customised filtering of customer churn data and a wide range of visualisations to help users understand complex results easily.
 
 
 # Project Requirements
