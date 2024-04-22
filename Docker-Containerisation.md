@@ -1,0 +1,1 @@
+This section explains how we simplified the process of running our project, despite having so many files in our backend and frontend.
