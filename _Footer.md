@@ -1,1 +1,0 @@
-Navigate to the respective pages to check out our project!
